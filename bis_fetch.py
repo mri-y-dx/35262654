@@ -243,11 +243,12 @@ def main():
             print("→ スキップ")
             continue
 
-        results.append({
-            "source": art["source"],
-            "title": art["title"],
-            "analysis": analysis
-        })
+    results.append({
+       "source": art["source"],
+       "title": art["title"],
+       "url": art["url"],   # ←これ追加
+       "analysis": analysis
+    })
 
     report = design_report(results)
 
